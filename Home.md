@@ -20,7 +20,7 @@
 ## 코드 및 실행결과 설명
 1. 필터를 이용하여 웹페이지 접속시 로그인을 확인하고 기존 DB에 등록되어 있을 경우 관리 시스템 메인 페이지로 접속 가능하다.
 
-![1](homework2/homework2/images/1.PNG)
+![1](homework2/images/1.PNG)
 ```
 @Controller
 public class LoginController {
