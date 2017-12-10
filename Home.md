@@ -21,6 +21,9 @@
 1. 필터를 이용하여 웹페이지 접속시 로그인을 확인하고 기존 DB에 등록되어 있을 경우 관리 시스템 메인 페이지로 접속 가능하다.
 
 ![로그인 페이지](https://github.com/ierahn/homework2/blob/master/homework2/images/login.PNG)
+
+- 잘못된 사용자의 정보로 로그인 요청이 올 때에 에러 메세지를 나타내준다.
+![잘못된 사용자 로그인 요청](https://github.com/ierahn/homework2/blob/master/homework2/images/wronglogin.PNG)
 ```
 @Controller
 public class LoginController {
@@ -33,7 +36,6 @@ public class LoginController {
 		}
 ```
 
-![잘못된 사용자 로그인 요청](https://github.com/ierahn/homework2/blob/master/homework2/images/wronglogin.PNG)
 - 로그인 성공 후 메인 페이지가 나타나고 총 네 가지 항목이 나온다.
 ![메인 페이지](https://github.com/ierahn/homework2/blob/master/homework2/images/homepage.PNG)
 - 로그아웃 버튼을 누르게 되면 로그아웃 확인 메세지와 로그인 페이지가 뜨게 된다.
@@ -143,6 +145,7 @@ public List<CourseDB> sortByCategory() {
 
 ![수강 신청 완료 페이지](https://github.com/ierahn/homework2/blob/master/homework2/images/3-2.PNG)
 
+- 이는 DB에 저장 된다.
 ![수강 신청 내역 DB내 확인](https://github.com/ierahn/homework2/blob/master/homework2/images/3db.PNG)
 ***
 4. 수강 신청 조회를 누르게 되면 수강 신청을 한 과목만 나타나게 된다.
